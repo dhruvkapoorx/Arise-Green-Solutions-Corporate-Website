@@ -1,0 +1,31 @@
+{
+  "name": "arise-green-solutions",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Corporate website for Arise Green Solutions — E-Waste Management, Metal Recycling, Resource Recovery and Electronics Refurbishment.",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@vercel/blob": "^3.0.1",
+    "framer-motion": "^12.23.0",
+    "googleapis": "^166.0.0",
+    "gsap": "^3.13.0",
+    "lucide-react": "^0.544.0",
+    "next": "^16.0.0",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "zod": "^4.1.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.1.14",
+    "@types/node": "^22.0.0",
+    "@types/react": "^19.2.0",
+    "@types/react-dom": "^19.2.0",
+    "tailwindcss": "^4.1.14",
+    "typescript": "^5.9.0"
+  }
+}
