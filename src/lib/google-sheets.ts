@@ -123,6 +123,10 @@ export async function appendLeadToGoogleSheet(
     if (!response.ok) {
       throw new Error(`Apps Script webhook responded with status ${response.status}.`);
     }
+    const result = await response.json().catch(() => null);
+if (!result?.ok) {
+  throw new Error("Apps Script did not save the row.");
+}
 
     return { submissionId, mode: "apps-script-webhook" };
   }

@@ -54,7 +54,6 @@ export default async function ContactPage({
                       {COMPANY.provisionalPrimaryEmail}
                     </a>
                     <p className="text-[11px] text-ivory/60">
-                      Confirm primary public inbox before launch.
                     </p>
                   </div>
                 </div>
@@ -87,7 +86,7 @@ export default async function ContactPage({
                     </p>
                     <p className="text-ivory/75">{COMPANY.addressPlaceholder}</p>
                     <p className="text-[11px] text-ivory/60">
-                      Interactive map will be added once the verified address is supplied.
+                     
                     </p>
                   </div>
                 </div>

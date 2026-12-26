@@ -88,7 +88,7 @@ export default function RootLayout({
   };
 
   return (
-    <html lang="en" className={`${sora.variable} ${inter.variable}`}>
+    <html lang="en" data-scroll-behaviour="smooth" className={`${sora.variable} ${inter.variable}`}>
       <body className="min-h-screen flex flex-col bg-ivory text-charcoal antialiased">
         <script
           type="application/ld+json"

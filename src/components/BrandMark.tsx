@@ -1,4 +1,7 @@
 import React from "react";
+import { Lexend } from "next/font/google";
+
+const lexend = Lexend({ subsets: ["latin"], weight: "300" });
 
 interface BrandMarkProps {
   className?: string;
@@ -6,62 +9,27 @@ interface BrandMarkProps {
   variant?: "light" | "dark";
 }
 
-/**
- * Temporary geometric brand mark for Arise Green Solutions combining
- * a subtle rising leaf blade, circular economy recovery loop, and copper node.
- * Replace this SVG seamlessly when the official logo asset is finalised.
- */
+/** Arise sunburst mark, simplified from the business card so it stays clear at small sizes. */
 export function BrandMark({
   className = "",
-  size = 34,
+  size = 40,
   variant = "light",
 }: BrandMarkProps) {
-  const strokePrimary = variant === "light" ? "#F3F4EF" : "#123D2D";
-  const accent = "#D0A66B";
-  const emerald = "#26734D";
+  const color = variant === "light" ? "#D9DEE7" : "#3F4756";
 
   return (
     <svg
       width={size}
       height={size}
-      viewBox="0 0 40 40"
+      viewBox="0 0 100 100"
       fill="none"
-      xmlns="http://www.w3.org/2000/svg"
+      stroke={color}
+      strokeLinecap="round"
       className={className}
       aria-hidden="true"
     >
-      {/* Circular recovery arc */}
-      <path
-        d="M20 4.5C11.4396 4.5 4.5 11.4396 4.5 20C4.5 25.197 7.058 29.797 10.985 32.604"
-        stroke={strokePrimary}
-        strokeWidth="2"
-        strokeLinecap="round"
-      />
-      <path
-        d="M20 35.5C28.5604 35.5 35.5 28.5604 35.5 20C35.5 14.803 32.942 10.203 29.015 7.396"
-        stroke={accent}
-        strokeWidth="2"
-        strokeLinecap="round"
-      />
-      {/* Rising geometric leaf / precision vane */}
-      <path
-        d="M14.5 25.5C14.5 17.5 20.5 11.5 27.5 11.5C27.5 18.5 21.5 25.5 14.5 25.5Z"
-        fill={emerald}
-        fillOpacity="0.92"
-        stroke={strokePrimary}
-        strokeWidth="1.25"
-        strokeLinejoin="round"
-      />
-      {/* Central axis vein */}
-      <path
-        d="M14.5 25.5L23.5 16.5"
-        stroke="#F3F4EF"
-        strokeWidth="1.3"
-        strokeLinecap="round"
-      />
-      {/* Copper recovery node */}
-      <circle cx="29" cy="7.5" r="2.2" fill={accent} />
-      <circle cx="11" cy="32.5" r="1.8" fill={strokePrimary} />
+      <path strokeWidth="3.2" d="M50.0 29.0L50.0 2.0M55.4 29.7L62.4 3.6M60.5 31.8L74.0 8.4M64.8 35.2L83.9 16.1M68.2 39.5L91.6 26.0M70.3 44.6L96.4 37.6M71.0 50.0L98.0 50.0M70.3 55.4L96.4 62.4M68.2 60.5L91.6 74.0M64.8 64.8L83.9 83.9M60.5 68.2L74.0 91.6M55.4 70.3L62.4 96.4M50.0 71.0L50.0 98.0M44.6 70.3L37.6 96.4M39.5 68.2L26.0 91.6M35.2 64.8L16.1 83.9M31.8 60.5L8.4 74.0M29.7 55.4L3.6 62.4M29.0 50.0L2.0 50.0M29.7 44.6L3.6 37.6M31.8 39.5L8.4 26.0M35.2 35.2L16.1 16.1M39.5 31.8L26.0 8.4M44.6 29.7L37.6 3.6" />
+      <path strokeWidth="2" d="M52.7 29.2L55.0 12.3M58.0 30.6L64.5 14.9M62.8 33.3L73.1 19.9M66.7 37.2L80.1 26.9M69.4 42.0L85.1 35.5M70.8 47.3L87.7 45.0M70.8 52.7L87.7 55.0M69.4 58.0L85.1 64.5M66.7 62.8L80.1 73.1M62.8 66.7L73.1 80.1M58.0 69.4L64.5 85.1M52.7 70.8L55.0 87.7M47.3 70.8L45.0 87.7M42.0 69.4L35.5 85.1M37.2 66.7L26.9 80.1M33.3 62.8L19.9 73.1M30.6 58.0L14.9 64.5M29.2 52.7L12.3 55.0M29.2 47.3L12.3 45.0M30.6 42.0L14.9 35.5M33.3 37.2L19.9 26.9M37.2 33.3L26.9 19.9M42.0 30.6L35.5 14.9M47.3 29.2L45.0 12.3" />
     </svg>
   );
 }
@@ -78,17 +46,17 @@ export function BrandWordmark({
 
   return (
     <span className={`inline-flex items-center gap-3 ${className}`}>
-      <BrandMark variant={variant} size={32} />
+      <BrandMark variant={variant} className="h-9 w-9 shrink-0 md:h-10 md:w-10 lg:h-11 lg:w-11" />
       <span className="flex flex-col leading-none">
-        <span
-          className={`font-display text-[15px] font-semibold tracking-[0.06em] uppercase ${textColor}`}
-        >
-          Arise Green
-        </span>
+      <span
+  className={`${lexend.className} text-xl sm:text-2xl uppercase tracking-[0.4em] leading-none ${textColor}`}
+>
+  Arise
+</span>
         <span
           className={`mt-[3px] text-[9.5px] font-medium tracking-[0.26em] uppercase ${subColor}`}
         >
-          Solutions
+          Green Solutions
         </span>
       </span>
     </span>

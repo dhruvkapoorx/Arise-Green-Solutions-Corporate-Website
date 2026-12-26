@@ -304,15 +304,7 @@ export default function HomePage() {
             ))}
           </div>
 
-          <div className="flex items-start gap-3 p-4 bg-copper/12 border border-copper/40 text-xs text-charcoal/85">
-            <ShieldAlert className="w-4 h-4 text-forest shrink-0 mt-0.5" />
-            <p>
-              <strong>Verification Required Before Publication:</strong> Previously
-              referenced registrations (IEC, LMPC, EPR and CPCB CTE/CTO
-              authorisations) are held as editable placeholders until current
-              validity, issuing authority and entity scope are formally verified.
-            </p>
-          </div>
+         
         </div>
       </section>
 
