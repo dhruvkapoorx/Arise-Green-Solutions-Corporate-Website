@@ -44,20 +44,13 @@ export const metadata: Metadata = {
     siteName: COMPANY.name,
     title: `${COMPANY.name} — ${COMPANY.tagline}`,
     description: COMPANY.subheadline,
-    images: [
-      {
-        url: "/images/hero-facility.jpg",
-        width: 1200,
-        height: 675,
-        alt: "Arise Green Solutions resource recovery facility",
-      },
-    ],
+   images: [{ url: "/images/opengraph-image.jpeg", width: 1200, height: 630, alt: "Arise Green Solutions" }],
   },
   twitter: {
     card: "summary_large_image",
     title: `${COMPANY.name} — ${COMPANY.tagline}`,
     description: COMPANY.subheadline,
-    images: ["/images/hero-facility.jpg"],
+    images: ["/images/opengraph-image.jpeg"],
   },
   robots: {
     index: true,
