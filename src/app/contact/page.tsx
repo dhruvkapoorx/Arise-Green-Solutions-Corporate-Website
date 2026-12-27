@@ -64,7 +64,7 @@ export default async function ContactPage({
                     <p className="text-[11px] uppercase tracking-[0.14em] text-copper/85">
                       Business Phone
                     </p>
-                    <p className="text-ivory/75">{COMPANY.phonePlaceholder}</p>
+                    <p className="text-ivory/75"><a href={`tel:${COMPANY.phonePlaceholder.replace(/\s/g, "")}`} className="text-ivory/75 underline">{COMPANY.phonePlaceholder}</a></p>
                   </div>
                 </div>
 
@@ -74,7 +74,7 @@ export default async function ContactPage({
                     <p className="text-[11px] uppercase tracking-[0.14em] text-copper/85">
                       Direct WhatsApp
                     </p>
-                    <p className="text-ivory/75">{COMPANY.whatsappPlaceholder}</p>
+                    <p className="text-ivory/75"><a href={`https://wa.me/${COMPANY.whatsappPlaceholder.replace(/\D/g, "")}`} target="_blank" rel="noopener noreferrer" className="text-ivory/75 underline">{COMPANY.whatsappPlaceholder}</a></p>
                   </div>
                 </div>
 
@@ -85,9 +85,14 @@ export default async function ContactPage({
                       Registered / Office Address
                     </p>
                     <p className="text-ivory/75">{COMPANY.addressPlaceholder}</p>
-                    <p className="text-[11px] text-ivory/60">
-                     
-                    </p>
+                   <iframe
+  title="Arise Green Solutions location"
+  src="https://www.google.com/maps?q=Sector+127,+Noida,+Uttar+Pradesh&output=embed"
+  className="w-full h-56 mt-3 border-0 rounded"
+  loading="lazy"
+  referrerPolicy="no-referrer-when-downgrade"
+  allowFullScreen
+/>
                   </div>
                 </div>
               </div>
@@ -100,15 +105,7 @@ export default async function ContactPage({
               </div>
             </div>
 
-            <div className="border border-copper/45 bg-copper/12 p-5 text-xs leading-relaxed text-charcoal flex items-start gap-3">
-              <ShieldAlert className="w-4 h-4 text-forest shrink-0 mt-0.5" />
-              <p>
-                <strong>Pre-Launch Note:</strong> Secondary email{" "}
-                <span className="font-mono break-all">{COMPANY.provisionalSecondaryEmail}</span>{" "}
-                was previously shared and should be confirmed before displaying
-                publicly.
-              </p>
-            </div>
+           
           </aside>
 
           {/* Main Lead Generation Form */}

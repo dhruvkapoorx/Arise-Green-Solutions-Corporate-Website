@@ -1,5 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import { Inter, Sora } from "next/font/google";
+import Script from "next/script";
 import "./globals.css";
 import { COMPANY } from "@/lib/site-data";
 import { Navbar } from "@/components/Navbar";
@@ -37,6 +38,9 @@ export const metadata: Metadata = {
     "circular economy",
     "corporate e-waste recycling",
   ],
+  alternates: {
+    canonical: "/",
+  },
   openGraph: {
     type: "website",
     locale: "en_IN",
@@ -83,6 +87,18 @@ export default function RootLayout({
   return (
     <html lang="en" data-scroll-behaviour="smooth" className={`${sora.variable} ${inter.variable}`}>
       <body className="min-h-screen flex flex-col bg-ivory text-charcoal antialiased">
+        <Script
+          src="https://www.googletagmanager.com/gtag/js?id=G-LYEE5LNL3Q"
+          strategy="afterInteractive"
+        />
+        <Script id="google-analytics" strategy="afterInteractive">
+          {`
+            window.dataLayer = window.dataLayer || [];
+            function gtag(){dataLayer.push(arguments);}
+            gtag('js', new Date());
+            gtag('config', 'G-LYEE5LNL3Q');
+          `}
+        </Script>
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{

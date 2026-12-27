@@ -207,8 +207,8 @@ export function Footer() {
       </div>
 
       {/* Disclaimer */}
-      <div className="mx-auto max-w-[1440px] px-5 sm:px-8 lg:px-12 py-5 text-[11.5px] text-muted-light text-center">
-        Service acceptance is subject to applicable operational permissions and verified authorisation scope.
+      <div className="mx-auto max-w-[1440px] px-5 sm:px-8 lg:px-12 py-5 text-[14.5px] text-muted-light text-center">
+       Sustainable circular solutions for enterprise electronics across India.
       </div>
     </footer>
   );
